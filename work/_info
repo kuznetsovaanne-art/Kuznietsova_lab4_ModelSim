@@ -1,0 +1,21 @@
+m255
+K3
+13
+cModel Technology
+dC:\altera\91\modelsim_ase\examples
+vlogic_function
+!s100 TSNVIomcnX;`HOTolh65e2
+InfQ_3FDgV1EF[OkecAj5`1
+V15?JJcCAL7MHWzkACbCi?2
+dC:\altera\91\labs\IO42_Kuznietsova_lab4_2
+w1773675165
+8C:/altera/91/labs/IO42_Kuznietsova_lab4_2/logic_function_Kuznietsova.v
+FC:/altera/91/labs/IO42_Kuznietsova_lab4_2/logic_function_Kuznietsova.v
+L0 1
+OV;L;6.5b;42
+r1
+!s85 0
+31
+!s101 -O0
+!s102 -nocovercells
+o-work work -nocovercells -O0
